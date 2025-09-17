@@ -1,0 +1,1 @@
+{"version":3,"file":"Livro.d.ts","sourceRoot":"","sources":["../src/Livro.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,UAAU,EAAE,MAAM,cAAc,CAAC;AAE1C,qBAAa,KAAM,SAAQ,UAAU;IACa,KAAK,EAAE,MAAM;gBAAjD,MAAM,EAAE,MAAM,EAAE,GAAG,EAAE,MAAM,EAAS,KAAK,EAAE,MAAM;IAI7D,MAAM,IAAI,IAAI;CAGf"}

@@ -1,0 +1,1 @@
+{"version":3,"file":"Artigo.d.ts","sourceRoot":"","sources":["../src/Artigo.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,UAAU,EAAE,MAAM,cAAc,CAAC;AAE1C,qBAAa,MAAO,SAAQ,UAAU;IACY,GAAG,EAAE,MAAM;gBAA/C,MAAM,EAAE,MAAM,EAAE,GAAG,EAAE,MAAM,EAAS,GAAG,EAAE,MAAM;IAI3D,MAAM,IAAI,IAAI;CAGf"}

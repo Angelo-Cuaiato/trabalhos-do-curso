@@ -1,0 +1,1 @@
+{"version":3,"file":"Revista.d.ts","sourceRoot":"","sources":["../src/Revista.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,UAAU,EAAE,MAAM,cAAc,CAAC;AAE1C,qBAAa,OAAQ,SAAQ,UAAU;IACW,MAAM,EAAE,MAAM;gBAAlD,MAAM,EAAE,MAAM,EAAE,GAAG,EAAE,MAAM,EAAS,MAAM,EAAE,MAAM;IAI9D,MAAM,IAAI,IAAI;CAGf"}
